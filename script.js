@@ -5,7 +5,6 @@ async function getWeather() {
   if (!city) return alert("Digite uma cidade");
 
   try {
-    // pegar latitude e longitude da cidade
     const geoRes = await fetch(`https://geocoding-api.open-meteo.com/v1/search?name=${city}`);
     const geoData = await geoRes.json();
 
